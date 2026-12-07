@@ -1,0 +1,56 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: 1dev/server:17.2.9
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # /opt/onedev is the server home: the embedded database,
+      # repositories, search index, configuration and the admin
+      # account all live here. The entrypoint upgrades /opt/onedev
+      # from the image's /app on first boot, which is the documented
+      # usage (-v onedev:/opt/onedev); an empty TOS data folder is
+      # filled the same way, so nothing is hidden by the mount.
+      - /Volume1/DockerAppData/__APP_ID__/data:/opt/onedev
+    # Web UI only. The Git-over-SSH port 6611/tcp (exposed by the
+    # image) is intentionally not published, the same as Jenkins'
+    # agent port in #18 and Gitea's SSH port in #5: the package
+    # serves the web UI, and a user who needs SSH cloning can wire
+    # the port up themselves.
+    ports:
+      - "18098:6610"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: line. The image runs as root by design (no USER in
+    # its config; the entrypoint runs the Java service wrapper,
+    # which writes /opt/onedev and needs no privilege drop), the
+    # same reasoning as Gitea #5 / Stirling-PDF #6 / Linkding #8:
+    # do not force a user the image was not designed for.
+    # The host Docker socket is NOT mounted: docker-based CI job
+    # execution needs /var/run/docker.sock, but that is a
+    # host-security decision left to the user (the .lang discloses
+    # it). Git hosting, issues, code review and pipeline
+    # configuration all work without it.
+    healthcheck:
+      # No built-in HEALTHCHECK in the image config, but the image
+      # ships curl and OneDev answers / with 200 once the web server
+      # is up, both while the first-run setup wizard is pending
+      # (a redirect page to /~init) and after setup (verified live,
+      # see research/terramaster-apps-19.md). Do NOT probe
+      # /~api/server/ready here: OneDev's own end-to-end tests use
+      # it, but it only returns true after initial setup completes,
+      # so a fresh install would report unhealthy until the user
+      # finishes the wizard. start_period is generous because the
+      # first boot initializes the embedded database and the search
+      # index, which takes well over a minute on a NAS-class host.
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:6610/ >/dev/null || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 180s
+
+x-app-meta:
+  web:
+    port: 18098
+    protocol: http

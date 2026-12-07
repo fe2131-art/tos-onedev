@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the OneDev TOS 7 Docker application.
+# File name MUST be: onedev.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev 是一款开源 DevOps 平台，在单个容器中集成了 Git 托管、代码评审、问题跟踪和 CI/CD 流水线，使用内置数据库，无需外部数据库。基于 OneDev 官方 Docker 镜像（MIT 许可证）打包。首次启动会显示安装向导，请在其中创建管理员账户；本包不设置默认密码。Git over SSH 端口 6611 不由本包开放。基于 Docker 的 CI 任务执行需要用户自行挂载 /var/run/docker.sock。OneDev 基于 Java 运行，内存占用高于本商店的大多数应用，请为 NAS 保留足够的空闲内存。"
+
+[zh-hk]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev 是一款開源 DevOps 平台，在單個容器中整合了 Git 託管、代碼審查、問題追蹤和 CI/CD 流水線，使用內置數據庫，無需外部數據庫。基於 OneDev 官方 Docker 映像（MIT 授權）打包。首次啟動會顯示安裝精靈，請在其中建立管理員賬戶；本包不設置預設密碼。Git over SSH 連接埠 6611 不由本包開放。基於 Docker 的 CI 任務執行需要用戶自行掛載 /var/run/docker.sock。OneDev 基於 Java 運行，記憶體佔用高於本商店的大多數應用，請為 NAS 保留足夠的空閒記憶體。"
+
+[en-us]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev is an open-source DevOps platform combining Git hosting, code review, issue tracking and CI/CD pipelines in a single container with an embedded database, so no external database is needed. Packaged from the official OneDev Docker image (MIT license). On first start OneDev shows the setup wizard; create the admin account there — this package sets no default password. The Git-over-SSH port 6611 is not published by this package. Docker-based CI job execution needs /var/run/docker.sock mounted by the user. OneDev runs on Java and uses more memory than most apps on this store, so keep enough free RAM on the NAS."
+
+[ko-kr]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev는 Git 호스팅, 코드 리뷰, 이슈 트래킹, CI/CD 파이프라인을 내장 데이터베이스와 함께 단일 컨테이너에 담은 오픈 소스 DevOps 플랫폼으로, 외부 데이터베이스가 필요 없습니다. 공식 OneDev Docker 이미지(MIT 라이선스)를 기반으로 패키징되었습니다. 첫 시작 시 설정 마법사가 표시되며, 거기서 관리자 계정을 만드세요. 이 패키지는 기본 비밀번호를 설정하지 않습니다. Git over SSH 포트 6611은 이 패키지에서 공개하지 않습니다. Docker 기반 CI 작업 실행에는 사용자가 /var/run/docker.sock을 직접 마운트해야 합니다. OneDev는 Java로 동작하며 이 스토어의 다른 앱보다 메모리를 많이 사용하므로 NAS에 충분한 여유 RAM을 확보하세요."
+
+[ja-jp]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev は Git ホスティング、コードレビュー、課題管理、CI/CD パイプラインを組み込みデータベース付きの単一コンテナにまとめたオープンソースの DevOps プラットフォームで、外部データベースは不要です。公式 OneDev Docker イメージ（MIT ライセンス）を基にパッケージ化しました。初回起動時はセットアップウィザードが表示されるので、そこで管理者アカウントを作成してください。本パッケージは既定パスワードを設定しません。Git over SSH 用ポート 6611 は本パッケージでは公開しません。Docker ベースの CI ジョブ実行にはユーザーが /var/run/docker.sock を自らマウントする必要があります。OneDev は Java 製で本ストアの多くのアプリよりメモリを多く使うため、NAS に十分な空き RAM を確保してください。"
+
+[de-de]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev ist eine Open-Source-DevOps-Plattform, die Git-Hosting, Code-Review, Issue-Tracking und CI/CD-Pipelines in einem einzigen Container mit eingebetteter Datenbank vereint, sodass keine externe Datenbank nötig ist. Paketiert aus dem offiziellen OneDev-Docker-Image (MIT-Lizenz). Beim ersten Start zeigt OneDev den Einrichtungsassistenten; legen Sie dort das Administratorkonto an — dieses Paket setzt kein Standardpasswort. Der Git-over-SSH-Port 6611 wird von diesem Paket nicht veröffentlicht. Für die Docker-basierte Ausführung von CI-Jobs muss /var/run/docker.sock vom Benutzer selbst eingebunden werden. OneDev läuft auf Java und verbraucht mehr Speicher als die meisten Apps in diesem Store, also halten Sie genügend freien RAM auf dem NAS bereit."
+
+[fr-fr]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev est une plateforme DevOps open source qui réunit l'hébergement Git, la revue de code, le suivi des tickets et les pipelines CI/CD dans un seul conteneur avec une base de données intégrée, sans base de données externe. Package créé à partir de l'image Docker officielle de OneDev (licence MIT). Au premier démarrage, OneDev affiche l'assistant de configuration ; créez-y le compte administrateur — ce package ne définit aucun mot de passe par défaut. Le port Git-over-SSH 6611 n'est pas publié par ce package. L'exécution des jobs CI basés sur Docker nécessite que /var/run/docker.sock soit monté par l'utilisateur. OneDev fonctionne sur Java et consomme plus de mémoire que la plupart des applications de ce magasin : prévoyez suffisamment de RAM libre sur le NAS."
+
+[it-it]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev è una piattaforma DevOps open source che unisce hosting Git, revisione del codice, tracciamento delle issue e pipeline CI/CD in un unico container con database incorporato, senza bisogno di un database esterno. Pacchetto basato sull'immagine Docker ufficiale di OneDev (licenza MIT). Al primo avvio OneDev mostra la procedura guidata di configurazione; create lì l'account amministratore — questo pacchetto non imposta alcuna password predefinita. La porta Git-over-SSH 6611 non viene pubblicata da questo pacchetto. L'esecuzione dei job CI basati su Docker richiede che /var/run/docker.sock sia montato dall'utente. OneDev gira su Java e consuma più memoria della maggior parte delle app di questo store, quindi tenete abbastanza RAM libera sul NAS."
+
+[es-es]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev es una plataforma DevOps de código abierto que combina alojamiento Git, revisión de código, seguimiento de incidencias y pipelines de CI/CD en un solo contenedor con base de datos integrada, sin necesidad de base de datos externa. Empaquetado a partir de la imagen Docker oficial de OneDev (licencia MIT). En el primer inicio, OneDev muestra el asistente de configuración; crea allí la cuenta de administrador: este paquete no define ninguna contraseña predeterminada. El puerto Git-over-SSH 6611 no se publica en este paquete. La ejecución de trabajos CI basados en Docker requiere que el usuario monte /var/run/docker.sock. OneDev funciona sobre Java y usa más memoria que la mayoría de las aplicaciones de esta tienda, así que mantén suficiente RAM libre en el NAS."
+
+[hu-hu]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "A OneDev nyílt forráskódú DevOps platform, amely a Git-tárhelyet, a kódellenőrzést, a hibakövetést és a CI/CD folyamatokat egyetlen, beépített adatbázissal rendelkező konténerbe fogja össze, így nincs szükség külső adatbázisra. A hivatalos OneDev Docker-kép (MIT licenc) alapján csomagolva. Első indításkor a OneDev a beállító varázslót mutatja; hozza ott létre a rendszergazdai fiókot — ez a csomag nem állít be alapértelmezett jelszót. A Git-over-SSH 6611-es portját ez a csomag nem teszi közzé. A Docker-alapú CI-feladatok futtatásához a felhasználónak kell csatlakoztatnia a /var/run/docker.sock fájlt. A OneDev Java alapon fut, és több memóriát használ, mint a legtöbb alkalmazás ebben az áruházban, ezért hagyjon elegendő szabad RAM-ot a NAS-on."
+
+[pl-pl]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev to platforma DevOps typu open source łącząca hosting Git, przegląd kodu, śledzenie zgłoszeń i potoki CI/CD w jednym kontenerze z wbudowaną bazą danych, więc zewnętrzna baza danych nie jest potrzebna. Spakietowany z oficjalnego obrazu Docker OneDev (licencja MIT). Przy pierwszym uruchomieniu OneDev wyświetla kreatora konfiguracji; utwórz tam konto administratora — ten pakiet nie ustawia domyślnego hasła. Port Git-over-SSH 6611 nie jest publikowany w tym pakiecie. Wykonywanie zadań CI opartych na Dockerze wymaga zamontowania /var/run/docker.sock przez użytkownika. OneDev działa na Javie i zużywa więcej pamięci niż większość aplikacji w tym sklepie, dlatego należy zostawić wystarczająco dużo wolnej pamięci RAM na NAS."
+
+[tr-tr]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev, Git barındırma, kod incelemesi, sorun takibi ve CI/CD işlem hatlarını gömülü veritabanına sahip tek bir kapsayıcıda birleştiren, harici veritabanı gerektirmeyen açık kaynaklı bir DevOps platformudur. Resmî OneDev Docker görüntüsünden (MIT lisansı) paketlenmiştir. İlk başlatmada OneDev kurulum sihirbazını gösterir; yönetici hesabını orada oluşturun — bu paket varsayılan parola belirlemez. Git over SSH bağlantı noktası 6611 bu paket tarafından yayınlanmaz. Docker tabanlı CI işlerinin çalışması için /var/run/docker.sock dosyasının kullanıcı tarafından bağlanması gerekir. OneDev, Java üzerinde çalışır ve bu mağazadaki çoğu uygulamadan daha fazla bellek kullanır; bu nedenle NAS'ta yeterli boş RAM bırakın."
+
+[ru-ru]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev — это DevOps-платформа с открытым исходным кодом, объединяющая Git-хостинг, ревью кода, отслеживание задач и CI/CD-конвейеры в одном контейнере со встроенной базой данных, поэтому внешняя база данных не нужна. Собран из официального Docker-образа OneDev (лицензия MIT). При первом запуске OneDev показывает мастер настройки; создайте в нём учётную запись администратора — этот пакет не задаёт пароль по умолчанию. Порт Git-over-SSH 6611 в этом пакете не публикуется. Для выполнения CI-задач на основе Docker пользователю нужно самостоятельно смонтировать /var/run/docker.sock. OneDev работает на Java и потребляет больше памяти, чем большинство приложений в этом магазине, поэтому оставьте достаточно свободной оперативной памяти на NAS."
+
+[pt-pt]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "O OneDev é uma plataforma DevOps de código aberto que combina alojamento Git, revisão de código, acompanhamento de issues e pipelines de CI/CD num único contentor com base de dados incorporada, sem necessidade de base de dados externa. Empacotado a partir da imagem Docker oficial do OneDev (licença MIT). No primeiro arranque, o OneDev mostra o assistente de configuração; crie aí a conta de administrador — este pacote não define nenhuma palavra-passe predefinida. A porta Git-over-SSH 6611 não é publicada por este pacote. A execução de jobs de CI baseados em Docker exige que /var/run/docker.sock seja montado pelo utilizador. O OneDev corre sobre Java e usa mais memória do que a maioria das aplicações desta loja, por isso mantenha RAM livre suficiente no NAS."
+
+[cs-cz]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev je open-source DevOps platforma, která spojuje Git hosting, revize kódu, sledování úkolů a CI/CD pipeline v jediném kontejneru s vestavěnou databází, takže není potřeba externí databáze. Zabalen z oficiálního Docker obrazu OneDev (licence MIT). Při prvním spuštění OneDev zobrazí průvodce nastavením; vytvořte v něm účet správce — tento balíček nenastavuje žádné výchozí heslo. Port Git-over-SSH 6611 tento balíček nezveřejňuje. Ke spouštění CI úloh založených na Dockeru musí uživatel sám připojit /var/run/docker.sock. OneDev běží na Javě a spotřebuje více paměti než většina aplikací v tomto obchodě, proto na NAS nechte dostatek volné paměti RAM."
+
+[da-dk]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev er en open source-DevOps-platform, der samler Git-hosting, kodegennemgang, issue-tracking og CI/CD-pipelines i én enkelt container med indbygget database, så der ikke er brug for en ekstern database. Pakket fra det officielle OneDev Docker-image (MIT-licens). Ved første opstart viser OneDev opsætningsguiden; opret administratorkontoen der — denne pakke sætter ingen standardadgangskode. Git-over-SSH-porten 6611 offentliggøres ikke af denne pakke. Docker-baseret kørsel af CI-jobs kræver, at brugeren selv monterer /var/run/docker.sock. OneDev kører på Java og bruger mere hukommelse end de fleste apps i denne butik, så sørg for rigeligt ledig RAM på NAS'en."
+
+[nl-nl]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev is een opensource-DevOps-platform dat Git-hosting, code review, issue-tracking en CI/CD-pipelines samenbrengt in één container met een ingebouwde database, zodat er geen externe database nodig is. Verpakt vanuit de officiële OneDev Docker-image (MIT-licentie). Bij de eerste start toont OneDev de installatiewizard; maak daar het beheerdersaccount aan — dit pakket stelt geen standaardwachtwoord in. De Git-over-SSH-poort 6611 wordt door dit pakket niet gepubliceerd. Voor het uitvoeren van Docker-gebaseerde CI-taken moet de gebruiker zelf /var/run/docker.sock mounten. OneDev draait op Java en verbruikt meer geheugen dan de meeste apps in deze winkel, dus houd voldoende vrije RAM op de NAS over."
+
+[nb-no]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev er en DevOps-plattform med åpen kildekode som samler Git-hosting, kodegjennomgang, issue-sporing og CI/CD-pipelines i én enkelt container med innebygd database, så ingen ekstern database trengs. Pakket fra det offisielle OneDev Docker-bildet (MIT-lisens). Ved første oppstart viser OneDev oppsettsveiviseren; opprett administratorkontoen der — denne pakken setter ikke noe standardpassord. Git-over-SSH-porten 6611 publiseres ikke av denne pakken. Docker-basert kjøring av CI-jobber krever at brukeren selv monterer /var/run/docker.sock. OneDev kjører på Java og bruker mer minne enn de fleste apper i denne butikken, så hold nok ledig RAM på NAS-en."
+
+[sv-se]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev är en DevOps-plattform med öppen källkod som samlar Git-hosting, kodgranskning, ärendehantering och CI/CD-pipelines i en enda container med inbyggd databas, så ingen extern databas behövs. Paketerad från den officiella OneDev Docker-avbildningen (MIT-licens). Vid första starten visar OneDev installationsguiden; skapa administratörskontot där — det här paketet anger inget standardlösenord. Git-over-SSH-porten 6611 publiceras inte av detta paket. Docker-baserad körning av CI-jobb kräver att användaren själv monterar /var/run/docker.sock. OneDev körs på Java och använder mer minne än de flesta appar i den här butiken, så ha tillräckligt med ledigt RAM-minne på NAS-en."
+
+[el-gr]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "Το OneDev είναι μια πλατφόρμα DevOps ανοιχτού κώδικα που συνδυάζει φιλοξενία Git, ανασκόπηση κώδικα, παρακολούθηση ζητημάτων και pipelines CI/CD σε ένα μόνο container με ενσωματωμένη βάση δεδομένων, ώστε να μην χρειάζεται εξωτερική βάση δεδομένων. Συσκευασμένο από την επίσημη εικόνα Docker του OneDev (άδεια MIT). Κατά την πρώτη εκκίνηση το OneDev εμφανίζει τον οδηγό εγκατάστασης· δημιουργήστε εκεί τον λογαριασμό διαχειριστή — αυτό το πακέτο δεν ορίζει προεπιλεγμένο κωδικό πρόσβασης. Η θύρα Git-over-SSH 6611 δεν δημοσιεύεται από αυτό το πακέτο. Η εκτέλεση εργασιών CI που βασίζονται σε Docker απαιτεί ο χρήστης να προσαρτήσει ο ίδιος το /var/run/docker.sock. Το OneDev τρέχει σε Java και χρησιμοποιεί περισσότερη μνήμη από τις περισσότερες εφαρμογές αυτού του καταστήματος, επομένως κρατήστε αρκετή ελεύθερη RAM στο NAS."
+
+[ro-ro]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev este o platformă DevOps open source care combină găzduirea Git, revizuirea codului, urmărirea problemelor și pipeline-urile CI/CD într-un singur container cu bază de date încorporată, deci nu este nevoie de o bază de date externă. Împachetat din imaginea Docker oficială OneDev (licența MIT). La prima pornire, OneDev afișează asistentul de configurare; creați acolo contul de administrator — acest pachet nu setează nicio parolă implicită. Portul Git-over-SSH 6611 nu este publicat de acest pachet. Executarea joburilor CI bazate pe Docker necesită ca utilizatorul să monteze singur /var/run/docker.sock. OneDev rulează pe Java și folosește mai multă memorie decât majoritatea aplicațiilor din acest magazin, așa că păstrați suficientă memorie RAM liberă pe NAS."
+
+[th-th]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev คือแพลตฟอร์ม DevOps แบบโอเพนซอร์สที่รวมการโฮสต์ Git การรีวิวโค้ด การติดตามปัญหา และไปป์ไลน์ CI/CD ไว้ในคอนเทนเนอร์เดียวพร้อมฐานข้อมูลในตัว จึงไม่ต้องใช้ฐานข้อมูลภายนอก บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ OneDev (สัญญาอนุญาต MIT) เมื่อเริ่มครั้งแรก OneDev จะแสดงตัวช่วยตั้งค่า ให้สร้างบัญชีผู้ดูแลระบบที่นั่น แพ็กเกจนี้ไม่ได้ตั้งรหัสผ่านเริ่มต้น พอร์ต Git-over-SSH 6611 ไม่ได้เผยแพร่ในแพ็กเกจนี้ การรันงาน CI ที่ใช้ Docker จำเป็นต้องให้ผู้ใช้เมานต์ /var/run/docker.sock เอง OneDev ทำงานบน Java และใช้หน่วยความจำมากกว่าการส่วนใหญ่ในร้านค้านี้ โปรดเหลือ RAM ว่างบน NAS ให้เพียงพอ"
+
+[vi-vn]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev là nền tảng DevOps mã nguồn mở kết hợp lưu trữ Git, đánh giá mã, theo dõi issue và pipeline CI/CD trong một container duy nhất với cơ sở dữ liệu nhúng, nên không cần cơ sở dữ liệu bên ngoài. Được đóng gói từ image Docker chính thức của OneDev (giấy phép MIT). Khi khởi động lần đầu, OneDev hiển thị trình hướng dẫn thiết lập; hãy tạo tài khoản quản trị ở đó — gói này không đặt mật khẩu mặc định. Cổng Git-over-SSH 6611 không được xuất bản bởi gói này. Việc chạy các job CI dựa trên Docker yêu cầu người dùng tự gắn /var/run/docker.sock. OneDev chạy trên Java và dùng nhiều bộ nhớ hơn hầu hết các ứng dụng trong cửa hàng này, vì vậy hãy giữ đủ RAM trống trên NAS."
+
+[id-id]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev adalah platform DevOps sumber terbuka yang menggabungkan hosting Git, peninjauan kode, pelacakan issue, dan pipeline CI/CD dalam satu container dengan database bawaan, sehingga tidak memerlukan database eksternal. Dikemas dari image Docker resmi OneDev (lisensi MIT). Pada start pertama, OneDev menampilkan wizard penyiapan; buat akun administrator di sana — paket ini tidak mengatur kata sandi default. Port Git-over-SSH 6611 tidak dipublikasikan oleh paket ini. Menjalankan job CI berbasis Docker mengharuskan pengguna memasang /var/run/docker.sock sendiri. OneDev berjalan di Java dan memakai lebih banyak memori daripada kebanyakan aplikasi di toko ini, jadi sisakan RAM kosong yang cukup di NAS."
+
+[ar-sa]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev is an open-source DevOps platform combining Git hosting, code review, issue tracking and CI/CD pipelines in a single container with an embedded database, so no external database is needed. Packaged from the official OneDev Docker image (MIT license). On first start OneDev shows the setup wizard; create the admin account there — this package sets no default password. The Git-over-SSH port 6611 is not published by this package. Docker-based CI job execution needs /var/run/docker.sock mounted by the user. OneDev runs on Java and uses more memory than most apps on this store, so keep enough free RAM on the NAS."
+
+[he-il]
+name = "OneDev"
+auth = "__PUBLISHER__"
+descript = "OneDev is an open-source DevOps platform combining Git hosting, code review, issue tracking and CI/CD pipelines in a single container with an embedded database, so no external database is needed. Packaged from the official OneDev Docker image (MIT license). On first start OneDev shows the setup wizard; create the admin account there — this package sets no default password. The Git-over-SSH port 6611 is not published by this package. Docker-based CI job execution needs /var/run/docker.sock mounted by the user. OneDev runs on Java and uses more memory than most apps on this store, so keep enough free RAM on the NAS."
