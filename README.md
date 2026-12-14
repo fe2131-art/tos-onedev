@@ -31,8 +31,7 @@ Chapter 9 (Docker Development) and contains exactly four files:
 
 The package runs the **official upstream Docker image**
 `1dev/server:17.2.9` (multi-architecture: `linux/amd64` +
-`linux/arm64`), pinned to a fixed version tag. The image runs as root
-by design and mounts the data folder at `/opt/onedev`, where the
+`linux/arm64`), pinned to a fixed version tag. This package runs the image as user 1000:1000 (non-root) and mounts the data folder at `/opt/onedev`, where the
 embedded database, repositories, search index, configuration and the
 admin account live; the entrypoint fills an empty server home from the
 image on first boot, as documented upstream. The image ships no
@@ -67,4 +66,4 @@ This packaging is not affiliated with or endorsed by the upstream project; all t
 
 ## Third-party API disclosure
 
-Third-party API disclosure: this packaging adds no third-party API calls, analytics or telemetry of its own. Any external connections are made by the upstream application itself as part of its own features (such as integrations, notifications or update checks that the user configures or enables), sending only the data needed for those features to the destinations involved; see the upstream documentation linked above for details.
+Third-party API disclosure: this package makes no automatic external calls, sends no telemetry and performs no update checks. CI job execution uses the host Docker socket only if you mount it yourself; this package does not mount it.

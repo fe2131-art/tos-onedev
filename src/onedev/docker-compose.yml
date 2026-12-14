@@ -5,13 +5,13 @@ services:
     image: 1dev/server:17.2.9
     container_name: __APP_ID__
     restart: unless-stopped
+    # /opt/onedev is the server home: the embedded database,
+    # repositories, search index, configuration and the admin
+    # account all live here. The entrypoint upgrades /opt/onedev
+    # from the image's /app on first boot, which is the documented
+    # usage (-v onedev:/opt/onedev); an empty TOS data folder is
+    # filled the same way, so nothing is hidden by the mount.
     volumes:
-      # /opt/onedev is the server home: the embedded database,
-      # repositories, search index, configuration and the admin
-      # account all live here. The entrypoint upgrades /opt/onedev
-      # from the image's /app on first boot, which is the documented
-      # usage (-v onedev:/opt/onedev); an empty TOS data folder is
-      # filled the same way, so nothing is hidden by the mount.
       - /Volume1/DockerAppData/__APP_ID__/data:/opt/onedev
     # Web UI only. The Git-over-SSH port 6611/tcp (exposed by the
     # image) is intentionally not published, the same as Jenkins'
@@ -22,11 +22,21 @@ services:
       - "18098:6610"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: line. The image runs as root by design (no USER in
-    # its config; the entrypoint runs the Java service wrapper,
-    # which writes /opt/onedev and needs no privilege drop), the
-    # same reasoning as Gitea #5 / Stirling-PDF #6 / Linkding #8:
-    # do not force a user the image was not designed for.
+    # Runs as uid/gid 1000 (review V1, 2026-12-14: the image runs
+    # as root by design and the x86_64 review blocked listing on
+    # V1 alone). The upstream entrypoint
+    # (/root/bin/entrypoint.sh, verified in the image) only
+    # writes to /opt/onedev: it runs the Tanuki wrapper upgrade
+    # step (copies /app into /opt/onedev), touches
+    # /opt/onedev/IN_DOCKER, then execs the wrapper from
+    # /opt/onedev. It performs no chown, no setuid and no
+    # privileged-port bind (6610/6611 are above 1024), and Java
+    # needs only a writable /tmp and the /opt/onedev volume, so
+    # a non-root UID works provided the TOS installer chowns the
+    # app data folder to that UID. The wrapper binary itself
+    # needs /proc (present on a real TOS host; absent in this
+    # VM's test stack, see research/terramaster-apps-19.md).
+    user: "1000:1000"
     # The host Docker socket is NOT mounted: docker-based CI job
     # execution needs /var/run/docker.sock, but that is a
     # host-security decision left to the user (the .lang discloses
